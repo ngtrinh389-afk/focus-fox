@@ -1,0 +1,17 @@
+{
+  "name": "Bước ra khỏi màn hình · Foxy",
+  "short_name": "Focus Fox",
+  "description": "Bước ra khỏi màn hình cùng Foxy — tự chọn một khoảng nghỉ và hoạt động ngoài đời thực.",
+  "lang": "vi",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF7F1",
+  "theme_color": "#FBF7F1",
+  "icons": [
+    { "src": "foxy-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "foxy-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "foxy-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
